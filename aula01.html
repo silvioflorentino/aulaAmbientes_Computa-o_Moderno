@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ambientes de Computação e Máquinas Virtuais</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #111827;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+    color: #1e40af;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Ambientes de Computação</h1>
+<p>Bare Metal • Virtualização • Máquinas Virtuais • Contêineres</p>
+</header>
+
+<nav>
+<a href="#baremetal">Bare Metal</a>
+<a href="#virtualizacao">Virtualização</a>
+<a href="#vm">Máquinas Virtuais</a>
+<a href="#rede">Rede</a>
+<a href="#armazenamento">Armazenamento</a>
+<a href="#acesso">Acesso Remoto</a>
+<a href="#containers">Contêineres</a>
+</nav>
+
+<section id="baremetal">
+<h2>Sistemas Operacionais em Bare Metal</h2>
+
+<div class="card">
+<p>Execução direta do sistema operacional sobre o hardware físico, sem camadas intermediárias.</p>
+
+<h3>Vantagens</h3>
+<ul>
+<li>Alto desempenho</li>
+<li>Menor latência</li>
+<li>Acesso direto ao hardware</li>
+</ul>
+
+<h3>Desvantagens</h3>
+<ul>
+<li>Baixa flexibilidade</li>
+<li>Escalabilidade limitada</li>
+<li>Subutilização de recursos</li>
+</ul>
+
+<h3>Casos de Uso</h3>
+<ul>
+<li>Bancos de dados críticos</li>
+<li>Servidores dedicados</li>
+<li>Aplicações com GPU</li>
+</ul>
+</div>
+</section>
+
+<section id="virtualizacao">
+<h2>Virtualização e Hipervisores</h2>
+
+<div class="card">
+<p>Permite executar múltiplos sistemas operacionais em um único hardware.</p>
+
+<h3>Hipervisores Tipo 1</h3>
+<ul>
+<li>Executam diretamente no hardware</li>
+<li>Usados em data centers</li>
+<li>Maior desempenho</li>
+</ul>
+
+<h3>Hipervisores Tipo 2</h3>
+<ul>
+<li>Executam sobre um sistema operacional</li>
+<li>Usados em laboratórios</li>
+<li>Ideais para ensino e testes</li>
+</ul>
+
+<h3>Conceitos Técnicos</h3>
+<ul>
+<li>vCPU</li>
+<li>Overhead</li>
+<li>Snapshots</li>
+<li>Live Migration</li>
+<li>Ballooning</li>
+</ul>
+</div>
+</section>
+
+<section id="vm">
+<h2>Máquinas Virtuais</h2>
+
+<div class="card">
+<h3>Componentes de uma VM</h3>
+<ul>
+<li>vCPU</li>
+<li>vRAM</li>
+<li>Disco Virtual</li>
+<li>Placa de rede virtual</li>
+<li>Sistema operacional completo</li>
+</ul>
+
+<h3>Processo de Criação</h3>
+<ol>
+<li>Definir memória RAM</li>
+<li>Definir CPUs</li>
+<li>Criar disco virtual</li>
+<li>Montar ISO</li>
+<li>Instalar sistema operacional</li>
+</ol>
+</div>
+</section>
+
+<section id="rede">
+<h2>Configuração de Rede</h2>
+
+<div class="card">
+<h3>Modos de Rede</h3>
+<ul>
+<li><strong>NAT:</strong> Acesso à internet, sem acesso externo direto.</li>
+<li><strong>Bridge:</strong> VM recebe IP da rede real.</li>
+<li><strong>Host-only:</strong> Comunicação apenas com o host.</li>
+</ul>
+
+<h3>Conceitos</h3>
+<ul>
+<li>IP Estático</li>
+<li>DHCP</li>
+<li>Gateway</li>
+<li>DNS</li>
+<li>Máscara de Rede</li>
+</ul>
+</div>
+</section>
+
+<section id="armazenamento">
+<h2>Armazenamento</h2>
+
+<div class="card">
+<h3>Tipos de Disco</h3>
+<ul>
+<li>VDI</li>
+<li>VMDK</li>
+<li>VHD / VHDX</li>
+</ul>
+
+<h3>Provisionamento</h3>
+<ul>
+<li>Thin Provisioning</li>
+<li>Thick Provisioning</li>
+</ul>
+
+<h3>Snapshots</h3>
+<p>Permitem salvar o estado da máquina virtual e restaurar posteriormente.</p>
+</div>
+</section>
+
+<section id="acesso">
+<h2>Acesso Remoto</h2>
+
+<div class="card">
+<h3>SSH</h3>
+<ul>
+<li>Protocolo seguro</li>
+<li>Porta padrão 22</li>
+<li>Usado principalmente em Linux</li>
+</ul>
+
+<h3>RDP</h3>
+<ul>
+<li>Protocolo de acesso remoto do Windows</li>
+<li>Porta padrão 3389</li>
+</ul>
+</div>
+</section>
+
+<section id="containers">
+<h2>Contêineres</h2>
+
+<div class="card">
+<p>Virtualizam o sistema operacional, compartilhando o kernel do host.</p>
+
+<h3>Características</h3>
+<ul>
+<li>Inicialização rápida</li>
+<li>Baixo consumo de recursos</li>
+<li>Ideais para microsserviços</li>
+</ul>
+
+<h3>Comparação VM vs Contêiner</h3>
+
+<table>
+<tr>
+<th>Critério</th>
+<th>Máquina Virtual</th>
+<th>Contêiner</th>
+</tr>
+<tr>
+<td>Virtualiza</td>
+<td>Hardware</td>
+<td>Sistema Operacional</td>
+</tr>
+<tr>
+<td>Kernel próprio</td>
+<td>Sim</td>
+<td>Não</td>
+</tr>
+<tr>
+<td>Consumo de RAM</td>
+<td>Alto</td>
+<td>Baixo</td>
+</tr>
+<tr>
+<td>Tempo de Inicialização</td>
+<td>Minutos</td>
+<td>Segundos</td>
+</tr>
+</table>
+</div>
+</section>
+
+<footer>
+<p>Material Didático - Ambientes de Computação</p>
+<p>Professor: Seu Nome</p>
+</footer>
+
+</body>
+</html>
